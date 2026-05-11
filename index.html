@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>正在跳转...</title>
+    <!-- 这里是页面的小标题，可以不改 -->
+</head>
+<body>
+    <p style="text-align:center; margin-top: 50px; font-family: sans-serif;">
+        正在为您随机分配问卷，请稍候...
+    </p>
+
+    <script>
+        // 1. 把下面这两个链接，替换成你自己的问卷星链接
+        var urlA = "https://v.wjx.cn/vm/rGURy4K.aspx# "; 
+        var urlB = "https://v.wjx.cn/vm/YDd1XxE.aspx#";
+
+        // 2. 生成随机数（不用改这里）
+        var randomNumber = Math.random();
+
+        // 3. 判断跳转（不用改这里）
+        if (randomNumber < 0.5) {
+            window.location.href = urlA; // 小于0.5去A
+        } else {
+            window.location.href = urlB; // 大于等于0.5去B
+        }
+    </script>
+</body>
+</html>
